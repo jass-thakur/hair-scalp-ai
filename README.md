@@ -1,5 +1,10 @@
 # 🎯 Hair & Scalp Disease Prediction System
 
+<p align="center">
+  <img src="images/homepage.jpeg" alt="Hair & Scalp AI Home Page" width="900"/>
+</p>
+
+
 ## 🚀 Quick Start (EASIEST METHOD)
 
 ### Just Double-Click to Run:
