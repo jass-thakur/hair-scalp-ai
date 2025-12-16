@@ -1,0 +1,19 @@
+services:
+  # Django Backend Service
+  - type: web
+    name: hair-scalp-backend
+    env: python
+    region: oregon
+    plan: free
+    branch: main
+    buildCommand: "./build.sh"
+    startCommand: "cd minor && gunicorn minor.wsgi:application --workers 1 --threads 2 --timeout 120 --max-requests 100 --max-requests-jitter 10"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DJANGO_SETTINGS_MODULE
+        value: minor.settings_production
+      - key: WEB_CONCURRENCY
+        value: 1
