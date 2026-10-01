@@ -1,5 +1,7 @@
 # 🎯 Hair & Scalp Disease Prediction System
 
+🔗 Live demo: https://hair-self.vercel.app/
+
 <p align="center">
   <img src="images/homepage.jpeg" alt="Hair & Scalp AI Home Page" width="900"/>
 </p>
